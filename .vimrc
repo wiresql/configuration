@@ -1,14 +1,22 @@
-colorscheme sahara
-set background=dark
 syntax on
+set background=dark
+
+colorscheme catppuccin
+
+highlight Normal ctermbg=NONE
+highlight NonText ctermbg=NONE
+highlight SignColumn ctermbg=NONE
+highlight LineNr ctermbg=NONE
+highlight EndOfBuffer ctermbg=NONE
+highlight Comment ctermfg=green
+
 set tabstop=2
 set shiftwidth=2
 set expandtab
 set ai
-set number
+set relativenumber
 set hlsearch
 set ruler
 set nospell
-highlight Comment ctermfg=green
 
-set t_Co=256
+set t_Co=256  " `termguicolors` for newer emulators
